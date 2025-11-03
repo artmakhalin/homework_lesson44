@@ -1,0 +1,17 @@
+1
+Дан список Programmer(String name, String city, List<Task>  tasks). Каждый программист  имеет список задач
+Task (int Number, String description, Status status, int daysInProcessing) .
+Status {OPEN (открыта), IN_PROGESS (в работе), COMPLETED(завершена), CANCELED(отменена)}
+Сформировать Map<String, Integer> где ключ, это имя программиста (в данной задаче оно уникально),
+а значение количество задач в списке у данного программиста (в рамках этой задачи, считаем что список не пустой и в нем нет null значений)
+
+2
+Дан список Programmer(String name, String city, List<Task>  tasks). Каждый программист  имеет список задач
+Task (int Number, String description, Status status, int daysInProcessing) .
+Сформировать Map<Integer, Task> где ключ, это номер задачи, а значение сама задача
+
+3
+Дан список Programmer(String name, String city, List<Task>  tasks). Каждый программист  имеет список задач
+Task (int Number, String description, Status status, int daysInProcessing) .
+Сформировать Map<String, List<Task>> где ключ, это статус задачи, а значение список задач в этом статусе
+
